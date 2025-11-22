@@ -15,31 +15,31 @@ const Project = () => {
            <div className="container mt-5">
              <div className="row">
                 <div className="col-lg-4 col-md-6">
-                    <img src="/public/Images/Illustration/project1.jpg" alt="" className="img-fluid" />
+                    <img src="Images/Illustration/project1.jpg" alt="" className="img-fluid" />
                 </div>
                 <div  className="col-lg-4 col-md-6 mt-2">
-                    <img src="/public/Images/Illustration/project2.jpg" alt="" className="img-fluid"/>
+                    <img src="Images/Illustration/project2.jpg" alt="" className="img-fluid"/>
                 </div>
                 <div  className="col-lg-4 col-md-6 mt-2">
-                    <img src="/public/Images/Illustration/project3.jpg" alt="" className="img-fluid" />
+                    <img src="Images/Illustration/project3.jpg" alt="" className="img-fluid" />
                 </div>
                 <div  className="col-lg-4 col-md-6 mt-2">
-                    <img src="/public/Images/Illustration/project4.jpg" alt="" className="img-fluid"/>
+                    <img src="Images/Illustration/project4.jpg" alt="" className="img-fluid"/>
                 </div>
                 <div  className="col-lg-4 col-md-6 mt-2">
-                    <img src="/public/Images/Illustration/project5.jpg" alt="" className="img-fluid" />
+                    <img src="Images/Illustration/project5.jpg" alt="" className="img-fluid" />
                 </div>
                 <div  className="col-lg-4 col-md-6 mt-2">
-                    <img src="/public/Images/Illustration/project6.jpg" alt="" className="img-fluid" />
+                    <img src="Images/Illustration/project6.jpg" alt="" className="img-fluid" />
                 </div>
                 <div  className="col-lg-4 col-md-6 mt-2">
-                    <img src="/public/Images/Illustration/project7.jpg" alt="" className="img-fluid"/>
+                    <img src="Images/Illustration/project7.jpg" alt="" className="img-fluid"/>
                 </div>
                 <div  className="col-lg-4 col-md-6 mt-2">
-                    <img src="/public/Images/Illustration/project8.jpg" alt="" className="img-fluid"/>
+                    <img src="Images/Illustration/project8.jpg" alt="" className="img-fluid"/>
                 </div>
                 <div  className="col-lg-4 col-md-6 mt-2">
-                    <img src="/public/Images/Illustration/project9.jpg" alt="" className="img-fluid"/>
+                    <img src="Images/Illustration/project9.jpg" alt="" className="img-fluid"/>
                 </div>
             </div>
            </div>
@@ -48,7 +48,7 @@ const Project = () => {
                 <div className="row pt-5 ">
                     <div className="col-lg-3 pt-5">
                         <div>
-                            <img src="/public/Images/Illustration/logo (10).png" alt="" />
+                            <img src="Images/Illustration/logo-10.png" alt="" />
                         </div>
                         <div className="mt-3">
                             <p className="para09">Get the breathing space now, and we’ll extend your term at the other end</p>

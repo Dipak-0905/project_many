@@ -86,7 +86,7 @@ const Homesection = () => {
                 <div className="container  ">
                     <div className="row text-center  ">
                         <div className="col-xl-2 col-lg-2 col-md-4 col-sm-6 single-cat   ">
-                            <img src="/public/Images/Illustration/services1 (1).svg" alt="" className="img-fluid" />
+                            <img src="/public/Images/Illustration/services1-1.svg" alt="" className="img-fluid" />
                             <p className="fs-5">Landspacping</p>
                         </div>
                         <div className="col-xl-2 col-lg-2 col-md-4 col-sm-6 single-cat">
@@ -125,7 +125,7 @@ const Homesection = () => {
                         <div className="col-lg-6 mt-5">
                             <h1 className="text-light para0">We have been designing gardens since 1990</h1>
                             <p className="text-light para09">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi sollicitudin ante nisl, non feugiat null fermentum lobortis. Aenean placerat ipsum ut velit elementum, in sodales tellus viverra. Phasellus vestibulum, ex non lobortis faucibus.</p>
-                            <img src="/public/Images/Illustration/about1.jpg" alt="" className="img-fluid" />
+                            <img src="Images/Illustration/about1.jpg" alt="" className="img-fluid" />
                         </div>
                         <div className="col-lg-6 mt-5">
                             <h3 className="text-light para07">Our Mission</h3>
@@ -137,7 +137,7 @@ const Homesection = () => {
                                     <a href="" className="nav-link p-3">Learn More About Us</a>
                                 </div>
                                 <div className="mt-5">
-                                    <img src="/public/Images/Illustration/about2.jpg" alt="" className=" mt-5 img-fluid" />
+                                    <img src="Images/Illustration/about2.jpg" alt="" className=" mt-5 img-fluid" />
                                 </div>
                             </div>
                         </div>
@@ -150,21 +150,21 @@ const Homesection = () => {
                 <div className="row">
                     <div className="col-lg-4 col-md-6 border border-1">
                         <div className="mt-3">
-                            <img src="/public/Images/Illustration/check (1).png" alt="" className="img1 img-fluid" />
+                            <img src="Images/Illustration/check (1).png" alt="" className="img1 img-fluid" />
                         </div>
                         <a href="#" className="anchor2 text-decoration-none fs-3">We prefer quality first</a>
                         <p className="para09">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi sollicitudin ante nisl, non feugiat null fermentum lobortis.</p>
                     </div>
                     <div className="col-lg-4  col-md-6 border border-1">
                         <div className="mt-3">
-                            <img src="/public/Images/Illustration/check (1).png" alt="" className="img1" />
+                            <img src="Images/Illustration/check (1).png" alt="" className="img1" />
                         </div>
                         <a href="#" className="anchor2 text-decoration-none fs-3">We prefer quality first</a>
                         <p className="para09">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi sollicitudin ante nisl, non feugiat null fermentum lobortis.</p>
                     </div>
                     <div className="col-lg-4 col-md-6 border border-1">
                         <div className="mt-3">
-                            <img src="/public/Images/Illustration/check (1).png" alt="" className="img1" />
+                            <img src="Images/Illustration/check (1).png" alt="" className="img1" />
                         </div>
                         <a href="#" className="anchor2 text-decoration-none fs-3">We prefer quality first</a>
                         <p className="para09">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi sollicitudin ante nisl, non feugiat null fermentum lobortis.</p>
@@ -180,19 +180,19 @@ const Homesection = () => {
                     <div className="mt-5">
                         <Slider {...settings}>
                             <div>
-                                <img src="/public/Images/Illustration/project1.jpg" alt="" className="img-fluid" />
+                                <img src="Images/Illustration/project1.jpg" alt="" className="img-fluid" />
                             </div>
                             <div>
-                                <img src="/public/Images/Illustration/project2.jpg" alt="" className="img-fluid" />
+                                <img src="Images/Illustration/project2.jpg" alt="" className="img-fluid" />
                             </div>
                             <div>
-                                <img src="/public/Images/Illustration/project3.jpg" alt="" className="img-fluid" />
+                                <img src="Images/Illustration/project3.jpg" alt="" className="img-fluid" />
                             </div>
                             <div>
-                                <img src="/public/Images/Illustration/project3.jpg" alt="" className="img-fluid" />
+                                <img src="Images/Illustration/project3.jpg" alt="" className="img-fluid" />
                             </div>
                             <div>
-                                <img src="/public/Images/Illustration/project1.jpg" alt="" className="img-fluid" />
+                                <img src="Images/Illustration/project1.jpg" alt="" className="img-fluid" />
                             </div>
                         </Slider>
 
@@ -203,7 +203,7 @@ const Homesection = () => {
             <section className="container">
                 <div className="row">
                     <div className="col-lg-4 col-md-6">
-                        <img src="/public/Images/Illustration/visit_bg.jpg" alt="" className="img-fluid oppo" />
+                        <img src="Images/Illustration/visit_bg.jpg" alt="" className="img-fluid oppo" />
                     </div>
                     <div className="col-lg-4 col-md-6 demo ">
 
@@ -217,7 +217,7 @@ const Homesection = () => {
 
                             <div className="d-flex">
                                 <div>
-                                    <img src="/public/Images/Illustration/testimonial.png" alt="" />
+                                    <img src="Images/Illustration/testimonial.png" alt="" />
                                 </div>
                                 <div>
                                     <div class="founder-text px-4 mt-3">
@@ -269,7 +269,7 @@ const Homesection = () => {
                 <div className="row pt-5 ">
                     <div className="col-lg-3">
                         <div>
-                            <img src="/public/Images/Illustration/logo (10).png" alt="" />
+                            <img src="Images/Illustration/logo (10).png" alt="" />
                         </div>
                         <div className="mt-3">
                             <p className="para09">Get the breathing space now, and we’ll extend your term at the other end</p>

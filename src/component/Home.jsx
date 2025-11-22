@@ -14,7 +14,7 @@ const Home = () =>{
                     <div>
                         <nav className="navbar navbar-expand-lg import">
                             <div className="container import  ">
-                                <img src="/public/Images/Illustration/logo (10).png" alt="" className=""/>
+                                <img src="Images/Illustration/logo2_footer.png" alt="" className=""/>
                                 <button type="button" className="navbar-toggler border border-0 " data-bs-target="#mymenu" data-bs-toggle="collapse">
                                     <span className="navbar-toggler-icon"></span>
                                 </button>

@@ -15,27 +15,27 @@ const Services = () => {
                 <div className="container  ">
                     <div className="row text-center  ">
                         <div className="col-xl-2 col-lg-2 col-md-4 col-sm-6 single-cat   ">
-                            <img src="/public/Images/Illustration/services1 (1).svg" alt="" className="img-fluid" />
+                            <img src="/public/Images/Illustration/services1-1.svg" alt="" className="img-fluid" />
                             <p className="fs-5">Landspacping</p>
                         </div>
                         <div className="col-xl-2 col-lg-2 col-md-4 col-sm-6 single-cat">
-                            <img src="/public/Images/Illustration/services1 (1).svg" alt="" className="img-fluid" />
+                            <img src="/public/Images/Illustration/services1-1.svg" alt="" className="img-fluid" />
                             <p className="fs-5">Planting</p>
                         </div>
                         <div className="col-xl-2 col-lg-2 col-md-4 col-sm-6 single-cat">
-                            <img src="/public/Images/Illustration/download (2).svg" alt="" />
+                            <img src="/public/Images/Illustration/download-2.svg" alt="" />
                             <p className="fs-5">Watering</p>
                         </div>
                         <div className="col-xl-2 col-lg-2 col-md-4 col-sm-6 single-cat">
-                            <img src="/public/Images/Illustration/services3 (1).svg" alt="" />
+                            <img src="/public/Images/Illustration/services3-1.svg" alt="" />
                             <p className="fs-5">Fence</p>
                         </div>
                         <div className="col-xl-2 col-lg-2 col-md-4 col-sm-6 single-cat">
-                            <img src="/public/Images/Illustration/services4 (1).svg" alt="" />
+                            <img src="/public/Images/Illustration/services4-1.svg" alt="" />
                             <p className="fs-5">Removing</p>
                         </div>
                         <div className="col-xl-2 col-lg-2 col-md-4 col-sm-6 single-cat">
-                            <img src="/public/Images/Illustration/services5 (1).svg" alt="" />
+                            <img src="/public/Images/Illustration/services5-1.svg" alt="" />
                             <p className="fs-5">Lawn Moving</p>
                         </div>
                     </div>
@@ -47,10 +47,10 @@ const Services = () => {
                <div className="container">
                  <div className="row">
                     <div className="col-lg-4">
-                        <img src="/public/Images/Illustration/services-details1.jpg" alt=""  className="img-fluid" />
+                        <img src="Images/Illustration/services-details1.jpg" alt=""  className="img-fluid" />
                     </div>
                     <div className="col-lg-4">
-                        <img src="/public/Images/Illustration/services-details2.jpg" alt=""  className="img-fluid"/>
+                        <img src="Images/Illustration/services-details2.jpg" alt=""  className="img-fluid"/>
                     </div>
                     <div className="col-lg-4">
                         <h1 className="para03 ">Fence</h1>
@@ -68,7 +68,7 @@ const Services = () => {
              <section className="container">
                 <div className="row">
                     <div className="col-lg-4 col-md-6">
-                        <img src="/public/Images/Illustration/visit_bg.jpg" alt="" className="img-fluid oppo" />
+                        <img src="Images/Illustration/visit_bg.jpg" alt="" className="img-fluid oppo" />
                     </div>
                     <div className="col-lg-4 col-md-6 demo ">
 
@@ -82,7 +82,7 @@ const Services = () => {
 
                             <div className="d-flex">
                                 <div>
-                                    <img src="/public/Images/Illustration/testimonial.png" alt="" />
+                                    <img src="Images/Illustration/testimonial.png" alt="" />
                                 </div>
                                 <div>
                                     <div class="founder-text px-4 mt-3">
@@ -134,7 +134,7 @@ const Services = () => {
                 <div className="row pt-5 ">
                     <div className="col-lg-3">
                         <div>
-                            <img src="/public/Images/Illustration/logo (10).png" alt="" />
+                            <img src="Images/Illustration/logo-10.png" alt="" />
                         </div>
                         <div className="mt-3">
                             <p className="para09">Get the breathing space now, and we’ll extend your term at the other end</p>

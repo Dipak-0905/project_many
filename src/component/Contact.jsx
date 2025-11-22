@@ -72,7 +72,7 @@ const Contact = () => {
                 <div className="row pt-5 ">
                     <div className="col-lg-3 pt-5">
                         <div>
-                            <img src="/public/Images/Illustration/logo (10).png" alt="" />
+                            <img src="Images/Illustration/logo-10.png" alt="" />
                         </div>
                         <div className="mt-3">
                             <p className="para09">Get the breathing space now, and we’ll extend your term at the other end</p>
